@@ -1,0 +1,119 @@
+[
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120000-7",
+      "Balance": 1800,
+      "IsActive": true
+    },
+    "FirstName": "Andre",
+    "LastName": "Quintiliano",
+    "Email": "andre@getmail.com",
+    "PhoneNumber": "0452-493-977",
+    "Age": 25
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120001-7",
+      "Balance": 350,
+      "IsActive": true
+    },
+    "FirstName": "Luiz",
+    "LastName": "Ferreira",
+    "Email": "luiz@getmail.com",
+    "PhoneNumber": "0451-493-977",
+    "Age": 26
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120002-7",
+      "Balance": 0.01,
+      "IsActive": true
+    },
+    "FirstName": "Bianca",
+    "LastName": "Mazas",
+    "Email": "bianca@getmail.com",
+    "PhoneNumber": "0452-987-633",
+    "Age": 30
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120003-7",
+      "Balance": 300,
+      "IsActive": true
+    },
+    "FirstName": "Rob",
+    "LastName": "",
+    "Email": "rob@getmail.com",
+    "PhoneNumber": "0458-458-458",
+    "Age": 36
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120004-7",
+      "Balance": 0,
+      "IsActive": true
+    },
+    "FirstName": "Jonas",
+    "LastName": "Black",
+    "Email": "black@getmail.com",
+    "PhoneNumber": "0123-456-897",
+    "Age": 36
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120005-7",
+      "Balance": 0,
+      "IsActive": true
+    },
+    "FirstName": "Queen",
+    "LastName": "Maj",
+    "Email": "maj@getmail.com",
+    "PhoneNumber": "0458-478-498",
+    "Age": 25
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120006-7",
+      "Balance": 0,
+      "IsActive": true
+    },
+    "FirstName": "King",
+    "LastName": "Will",
+    "Email": "will@getmail.com",
+    "PhoneNumber": "0421-413-433",
+    "Age": 85
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120007-7",
+      "Balance": 1000,
+      "IsActive": true
+    },
+    "FirstName": "Robrt",
+    "LastName": "Shan",
+    "Email": "rob@getmail.com",
+    "PhoneNumber": "0456-456-456",
+    "Age": 25
+  },
+  {
+    "Password": "@a123456",
+    "Account": {
+      "AccountNumber": "120008-7",
+      "Balance": 120,
+      "IsActive": true
+    },
+    "FirstName": "Jorge",
+    "LastName": "Silva",
+    "Email": "jorge@getmail.com",
+    "PhoneNumber": "0456-456-456",
+    "Age": 25
+  }
+]

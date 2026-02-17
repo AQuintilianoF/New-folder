@@ -1,0 +1,57 @@
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.exe
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.deps.json
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.runtimeconfig.json
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfo.cs
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\refint\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.genruntimeconfig.cache
+C:\Users\andre\Desktop\Torrens IT\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\ref\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.exe
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.deps.json
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.runtimeconfig.json
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\bin\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfo.cs
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\refint\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\BankApp.genruntimeconfig.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_A2\BankApp\obj\Debug\net9.0\ref\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.AssemblyInfo.cs
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\refint\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\bin\Debug\net9.0\BankApp.exe
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\bin\Debug\net9.0\BankApp.deps.json
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\bin\Debug\net9.0\BankApp.runtimeconfig.json
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\bin\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\bin\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.genruntimeconfig.cache
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\ref\BankApp.dll
+C:\Users\andre\Desktop\Torrens IT\TRIM 2\ISE102_QuintilianoAndre_Ass\BankApp\obj\Debug\net9.0\BankApp.sourcelink.json
+C:\Users\andre\Desktop\New folder\bin\Debug\net9.0\BankApp.exe
+C:\Users\andre\Desktop\New folder\bin\Debug\net9.0\BankApp.deps.json
+C:\Users\andre\Desktop\New folder\bin\Debug\net9.0\BankApp.runtimeconfig.json
+C:\Users\andre\Desktop\New folder\bin\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\New folder\bin\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.AssemblyInfo.cs
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.dll
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\refint\BankApp.dll
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.pdb
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\BankApp.genruntimeconfig.cache
+C:\Users\andre\Desktop\New folder\obj\Debug\net9.0\ref\BankApp.dll
